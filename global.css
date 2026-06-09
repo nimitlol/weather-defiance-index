@@ -1,0 +1,14 @@
+/* A.T. FIELD — Weather Defiance Index
+ * NativeWind entrypoint. Import once at the app root:
+ *   import './global.css';
+ */
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* Default the whole surface to the void. */
+@layer base {
+  :root {
+    background-color: #000000;
+  }
+}

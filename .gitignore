@@ -1,0 +1,30 @@
+# --- Python ---
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+*.egg-info/
+
+# --- Node / Vite ---
+node_modules/
+web/dist/
+dist/
+*.log
+
+# --- Runtime / local state ---
+# runtime SQLite (users, tokens, scored runs)
+backend/atfield.db
+*.sqlite
+.env
+*.env
+
+# real per-run weather for the author's private garmin.db — not for publishing.
+# (clones use the synthetic backend/sample_runs.json instead)
+backend/weather_cache.json
+
+# --- OS / editor ---
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
